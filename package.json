@@ -1,0 +1,10 @@
+{
+  "name": "pluck-free-preview-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pluck MCP connection starter and zero-dependency, payment-disabled preview CLI.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "preview": "node src/cli.mjs", "mcp:smoke": "node src/mcp-smoke.mjs" }
+}

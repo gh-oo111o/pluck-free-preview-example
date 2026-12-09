@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.*
+WORK_REPORT.ko.txt
+submission-draft.txt
+.DS_Store
