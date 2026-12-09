@@ -1,0 +1,4 @@
+{"method":"initialize","httpStatus":200,"ok":true}
+{"method":"notifications/initialized","httpStatus":202,"ok":true}
+{"method":"tools/list","httpStatus":200,"ok":true}
+{"status":"ok","toolsListed":16,"toolCalls":0,"paymentAttempts":0}
